@@ -288,7 +288,7 @@ export default function App() {
           <motion.p variants={rise} initial="hidden" whileInView="show" viewport={{ once: true }}
             className="text-lg sm:text-xl md:text-2xl leading-loose italic mb-4"
             style={{ color: C.ink }}>
-            "Va u ikkinchisiga ulfat va muhabbat qilishingiz uchun o'zlaringizdan juft yaratdi..."
+            "Va U ikkinchisiga ulfat va muhabbat qilishingiz uchun o'zlaringizdan juft yaratdi..."
           </motion.p>
           <motion.p variants={rise} initial="hidden" whileInView="show" viewport={{ once: true }} custom={1}
             className="font-cinzel text-[10px] tracking-[0.3em] uppercase"
