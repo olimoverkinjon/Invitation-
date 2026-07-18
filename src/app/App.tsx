@@ -394,17 +394,6 @@ export default function App() {
       <section id="rsvp" className="py-20 sm:py-24 px-5">
         <div className="max-w-md mx-auto">
           <div className="text-center mb-10 sm:mb-12">
-            <motion.div variants={rise} initial="hidden" whileInView="show" viewport={{ once: true }}>
-              <Label>Tasdiqlash</Label>
-            </motion.div>
-            <motion.h2 variants={rise} initial="hidden" whileInView="show" viewport={{ once: true }} custom={1}
-              className="font-cinzel text-2xl sm:text-3xl text-foreground mb-3">
-              Kelasizmi?
-            </motion.h2>
-            <motion.p variants={rise} initial="hidden" whileInView="show" viewport={{ once: true }} custom={2}
-              className="text-sm" style={{ color: C.ink42 }}>
-              Iltimos, 15 Iyul 2026 gacha xabar bering
-            </motion.p>
           </div>
 
           <AnimatePresence mode="wait">
