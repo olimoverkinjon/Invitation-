@@ -1,11 +1,28 @@
+# Wedding Invitation
 
-  # Design Invitation Template
+Animated online wedding invitation with RSVP. Guests open the link, see the event details and countdown, open the venue on the map and confirm whether they can attend; each answer arrives instantly in Telegram.
 
-  This is a code bundle for Design Invitation Template. The original project is available at https://www.figma.com/design/gu83BwNTv2llAM7Qpqik0j/Design-Invitation-Template.
+> 🇺🇿 RSVP'li onlayn to'y taklifnomasi: tadbir ma'lumotlari, ortga sanoq, xarita va mehmon javobi Telegram'ga keladi.
 
-  ## Running the code
+## Features
 
-  Run `npm i` to install the dependencies.
+- Event details, schedule and live countdown
+- Google Maps link to the venue
+- RSVP form → notification to Telegram chats
+- Mobile-first, animated UI
 
-  Run `npm run dev` to start the development server.
-  
+## Tech stack
+
+React · TypeScript · Vite · Tailwind CSS · shadcn/ui (Radix) · designed in Figma ([original design](https://www.figma.com/design/gu83BwNTv2llAM7Qpqik0j/Design-Invitation-Template))
+
+## Run locally
+
+```bash
+npm install
+cp .env.example .env   # add the bot token
+npm run dev
+```
+
+Deployed on Vercel (`vercel.json`, output in `dist/`).
+
+> ⚠️ `VITE_` variables end up in the client bundle. To keep the bot token private in production, send RSVPs through a serverless function instead.

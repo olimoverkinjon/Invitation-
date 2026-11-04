@@ -14,12 +14,13 @@ const COUPLE = {
   ceremony: "09:00",
 };
 
-const TELEGRAM_BOT_TOKEN = "8392905840:AAEPuc56sYL9noXcDfKdRTklJ2UZGdbS_z4";
+const TELEGRAM_BOT_TOKEN: string = import.meta.env.VITE_TELEGRAM_BOT_TOKEN ?? "";
 const TELEGRAM_CHAT_IDS  = ["6653845419", "1878471001"];
 const GOOGLE_MAPS_URL    = "https://maps.app.goo.gl/EMP3fg7EsaFZbTM69";
 const YANDEX_MAPS_URL    = "";
 
 async function sendTelegram(text: string) {
+  if (!TELEGRAM_BOT_TOKEN) return;
   for (const id of TELEGRAM_CHAT_IDS) {
     await fetch(`https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage`, {
       method: "POST",
